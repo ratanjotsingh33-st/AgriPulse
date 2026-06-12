@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+pydantic
+scikit-learn
+xgboost
+joblib
+requests
+python-dotenv
+streamlit
+plotly
+pandas
